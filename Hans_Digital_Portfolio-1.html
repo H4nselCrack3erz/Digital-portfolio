@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Hans — Digital Portfolio</title>
+<style>
+  :root {
+    --bg: #0b1020;
+    --card: #151c32;
+    --card2: #1c2540;
+    --text: #f5f7ff;
+    --muted: #aab4d0;
+    --accent: #7cdb65;
+    --accent2: #64b5ff;
+  }
+  * { box-sizing: border-box; }
+  html { scroll-behavior: smooth; }
+  body {
+    margin: 0;
+    font-family: Arial, Helvetica, sans-serif;
+    background: linear-gradient(135deg, #080c18, #101a30);
+    color: var(--text);
+    line-height: 1.6;
+  }
+  nav {
+    position: sticky; top: 0; z-index: 10;
+    background: rgba(8,12,24,.88);
+    backdrop-filter: blur(12px);
+    padding: 15px 7%;
+    display: flex; justify-content: space-between; align-items: center;
+    border-bottom: 1px solid #26304b;
+  }
+  nav strong { color: var(--accent); font-size: 1.15rem; }
+  nav a { color: var(--muted); text-decoration: none; margin-left: 20px; font-size: .92rem; }
+  nav a:hover { color: var(--text); }
+  .hero {
+    min-height: 88vh;
+    display: grid; place-items: center;
+    padding: 70px 7%;
+  }
+  .hero-inner { max-width: 1000px; width: 100%; }
+  .tag {
+    display: inline-block;
+    padding: 7px 13px;
+    border: 1px solid #38504a;
+    border-radius: 999px;
+    color: var(--accent);
+    background: #122019;
+    font-size: .85rem;
+  }
+  h1 { font-size: clamp(3rem, 9vw, 6.5rem); line-height: .95; margin: 22px 0; }
+  .hero p { max-width: 680px; color: var(--muted); font-size: 1.15rem; }
+  .buttons { margin-top: 28px; display: flex; gap: 12px; flex-wrap: wrap; }
+  .btn {
+    display: inline-block; padding: 12px 18px; border-radius: 12px;
+    text-decoration: none; font-weight: bold;
+    background: var(--accent); color: #071008;
+  }
+  .btn.secondary { background: var(--card2); color: var(--text); border: 1px solid #35405f; }
+  section { padding: 80px 7%; max-width: 1200px; margin: auto; }
+  .eyebrow { color: var(--accent); text-transform: uppercase; letter-spacing: 2px; font-size: .78rem; font-weight: bold; }
+  h2 { font-size: 2.3rem; margin: 8px 0 30px; }
+  .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 18px; }
+  .card {
+    background: linear-gradient(145deg, var(--card), #11182b);
+    border: 1px solid #283450;
+    border-radius: 18px; padding: 24px;
+  }
+  .card h3 { margin-top: 0; }
+  .card p { color: var(--muted); }
+  .skill {
+    display: inline-block; padding: 9px 13px; margin: 5px;
+    border-radius: 10px; background: var(--card2); color: #dfe6ff;
+    border: 1px solid #34405e;
+  }
+  .project { min-height: 190px; }
+  .number { color: var(--accent2); font-size: 1.8rem; font-weight: bold; }
+  footer {
+    text-align: center; padding: 40px 7%; color: var(--muted);
+    border-top: 1px solid #26304b;
+  }
+  @media (max-width: 650px) {
+    nav div:last-child { display: none; }
+    section { padding-top: 60px; padding-bottom: 60px; }
+  }
+</style>
+</head>
+<body>
+
+<nav>
+  <strong>HANS.</strong>
+  <div>
+    <a href="#about">About</a>
+    <a href="#skills">Skills</a>
+    <a href="#projects">Projects</a>
+    <a href="#goals">Goals</a>
+  </div>
+</nav>
+
+<header class="hero">
+  <div class="hero-inner">
+    <span class="tag">GRADE 11 • STUDENT • LEARNER</span>
+    <h1>Thomas Hans<br>Giangan</h1>
+    <p>
+      A curious Grade 11 student interested in science, technology, chess,
+      creativity, and learning how things work. This portfolio showcases
+      my interests, skills, projects, and goals.
+    </p>
+    <div class="buttons">
+      <a class="btn" href="#projects">View My Work</a>
+      <a class="btn secondary" href="#about">About Me</a>
+    </div>
+  </div>
+</header>
+
+<section id="about">
+  <div class="eyebrow">01 — About Me</div>
+  <h2>A little about me</h2>
+  <div class="card">
+    <p>
+      I am a Grade 11 student who enjoys exploring ideas both inside and
+      outside the classroom. I like solving problems, playing chess,
+      experimenting with technology, playing guitar, and working on
+      school projects.
+    </p>
+    <p>
+      I believe that improvement comes from curiosity, practice, and being
+      willing to learn from mistakes. My goal is to keep developing skills
+      that I can use in school, future studies, and real-world projects.
+    </p>
+  </div>
+</section>
+
+<section id="skills">
+  <div class="eyebrow">02 — Skills & Interests</div>
+  <h2>What I enjoy</h2>
+  <div class="card">
+    <span class="skill">♟ Chess</span>
+    <span class="skill">🔬 Science</span>
+    <span class="skill">💻 Technology</span>
+    <span class="skill">🤖 Robotics & Minecraft Builds</span>
+    <span class="skill">🎸 Guitar</span>
+    <span class="skill">🧠 Problem Solving</span>
+    <span class="skill">📚 Research</span>
+    <span class="skill">🎨 Creative Projects</span>
+  </div>
+</section>
+
+<section id="projects">
+  <div class="eyebrow">03 — Projects</div>
+  <h2>Selected work</h2>
+  <div class="grid">
+    <article class="card project">
+      <div class="number">01</div>
+      <h3>Radioactive Isotopes Presentation</h3>
+      <p>
+        A Grade 11 science group presentation covering radioactive isotopes
+        such as Technetium-99m, Carbon-14, and Cobalt-60.
+      </p>
+    </article>
+    <article class="card project">
+      <div class="number">02</div>
+      <h3>Mathematics Research Project</h3>
+      <p>
+        A school research project exploring performance differences in
+        rapid mathematics assessments across Grade 7–10 levels.
+      </p>
+    </article>
+    <article class="card project">
+      <div class="number">03</div>
+      <h3>Chess Development</h3>
+      <p>
+        I use chess as a way to practice calculation, pattern recognition,
+        planning, decision-making, and learning from games.
+      </p>
+    </article>
+    <article class="card project">
+      <div class="number">04</div>
+      <h3>Creative Technology</h3>
+      <p>
+        I enjoy experimenting with digital projects, coding ideas, and
+        building technical creations in games such as Minecraft.
+      </p>
+    </article>
+  </div>
+</section>
+
+<section id="goals">
+  <div class="eyebrow">04 — Goals</div>
+  <h2>Looking ahead</h2>
+  <div class="grid">
+    <div class="card">
+      <h3>Academic Growth</h3>
+      <p>Continue improving my performance in science, mathematics, and other subjects.</p>
+    </div>
+    <div class="card">
+      <h3>Technical Skills</h3>
+      <p>Build stronger skills in coding, technology, research, and digital creation.</p>
+    </div>
+    <div class="card">
+      <h3>Personal Growth</h3>
+      <p>Become more confident, disciplined, creative, and capable of tackling difficult problems.</p>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="eyebrow">05 — Contact</div>
+  <h2>Let's connect</h2>
+  <div class="card">
+    <p>
+      Interested in my work or school projects? You can add your preferred
+      email, social media, or other contact information here.
+    </p>
+    <p><strong>Email:</strong> <em>your-email@example.com</em></p>
+    <p><strong>Location:</strong> Cebu, Philippines</p>
+  </div>
+</section>
+
+<footer>
+  © 2026 Thomas Hans Giangan • Digital Portfolio
+</footer>
+
+</body>
+</html>
